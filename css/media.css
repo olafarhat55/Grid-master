@@ -1,0 +1,160 @@
+ /* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+    
+    .parent{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        'Rotary Rotary'
+        'iphone iphone'
+        'keyboard Games'
+        'imac imac'
+        'twitter icloud'
+        'ipad icloud'
+        'popular popular'
+        'tv tv';
+    }
+
+    .Rotary{
+        grid-area: Rotary;
+    }
+
+    .iphone{
+        grid-area: iphone;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 30px 20px 0;
+        
+    }
+
+    .iphone .iphone-content{
+        width: 50%;
+    }
+
+    .keyboard{
+        grid-area: keyboard;
+
+    }
+
+    .Games{
+grid-area: Games;
+    }
+
+    .imac{
+
+        grid-area: imac;
+        display: flex;
+        padding-bottom: 0px;
+        
+     
+    }
+    .imac .first-imac{
+        width: 50%;
+      
+        
+    }
+
+    .imac .first-imac .imac-img{
+        width: 400px;
+margin-bottom: 0px;
+     }
+
+   
+ .imac .second-imac{
+width: 50%;
+    
+} 
+
+
+ .ipad{
+    grid-area: ipad;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+
+    .twitter{
+        grid-area: twitter;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+    .icloud{
+        grid-area:icloud;
+       
+    }
+
+    .popular{
+        grid-area:popular;
+        padding-block: 30px;
+    }
+
+
+
+
+    .tv{
+        grid-area: tv;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+.tv .tv-img{
+    width: 40%;
+}
+    
+    
+    
+    
+     }
+
+ /* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {  }
+
+ /* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+ .parent{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        grid-template-areas: 
+        ' iphone iphone Rotary Rotary'
+        'keyboard imac imac icloud'
+        'Games ipad ipad icloud'
+        'twitter popular tv  tv'
+        ;
+    }
+
+   .Rotary{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+    text-align: center;
+   }
+
+    .ipad .ipad-img{
+        width: 80%;
+        margin-inline: auto;
+    }
+
+   .ipad button{
+    width: 90px;
+    height: 20px;
+    margin: 5px ;
+   }
+
+
+ 
+  
+ }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+ /* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {  }
